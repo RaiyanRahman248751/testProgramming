@@ -1,0 +1,8 @@
+Name : Md Raiyan Rahman	Roll : 15	Class : 6	Index : 1
+Name : Tafsirul Islam Sameer	Roll : 53	Class : 6	Index : 2
+Name : Sadi	Roll : 1	Class : 6	Index : 3
+Name : Al Mahmud Srijon	Roll : 18	Class : 6	Index : 4
+Name : Hasan Mahmud Ishraq	Roll : 39	Class : 6	Index : 5
+Name : Bashir Bin Sofir	Roll : 7	Class : 6	Index : 6
+Name : fah	Roll : 7	Class : 0	Index : 8
+Name : Md Husain Al Radi	Roll : 35	Class : 6	Index : 8

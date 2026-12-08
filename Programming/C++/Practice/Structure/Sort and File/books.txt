@@ -1,0 +1,5 @@
+Title : 	Mastering C++		Price : 	599
+Title : 	C++ Hacks		Price : 	650
+Title : 	Road to Google		Price : 	1250
+Title : 	Sharping C#		Price : 	689
+Title : 	Tips about C#		Price : 	750
