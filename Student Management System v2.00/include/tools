@@ -1,0 +1,202 @@
+#pragma once
+#include <iostream>
+#include <string>
+#include <chrono>
+#include <thread>
+#include <conio.h>
+#include <windows.h>
+
+using namespace std;
+using namespace chrono;
+using namespace this_thread;
+
+// ===== OS Detection =====
+#if defined(_WIN32) || defined(_WIN64)
+    #define OS_WINDOWS 1
+#elif defined(__APPLE__) || defined(__MACH__)
+    #define OS_MAC 1
+#elif defined(__linux__) || defined(__unix__)
+    #define OS_LINUX 1
+#endif
+
+// ===== Colors =====
+#define RESET   "\033[0m"
+#define TITLE   "\033[1;96m"  // Main title - Bold Bright Cyan
+#define SUB     "\033[1;35m"  // Sub title - Bold Magenta
+#define NUM     "\033[93m"    // Menu number - Bright Yellow
+#define NAME    "\033[97m"    // Menu name - Bright White
+#define PROMPT  "\033[36m"    // Enter choice - Cyan
+#define SUCCESS "\033[1;92m"  // Success - Bold Bright Green
+#define ERR   "\033[1;91m"  // Error - Bold Bright Red
+#define WARNING "\033[1;93m"  // Warning - Bold Bright Yellow
+#define INFO    "\033[90m"    // Info / Searching - Gray
+#define HEADER  "\033[1;4;34m"// Table header - Bold Underline Blue
+
+// ===== Console Helpers =====
+inline void enableColors() {
+#if defined(OS_WINDOWS)
+    SetConsoleMode(GetStdHandle(STD_OUTPUT_HANDLE),
+        ENABLE_PROCESSED_OUTPUT | ENABLE_VIRTUAL_TERMINAL_PROCESSING);
+#endif
+}
+inline void clearScreen() {
+    cout << "\033[2J\033[H";
+}
+inline void pause() {
+    cout << INFO << "\nPress any key to continue..." << RESET;
+    _getwch();
+}
+
+//Others
+bool validId(int& stdId){
+	if(stdId == -1){	//check that id is set to -1 or not
+		return false;	//return false if id is set to -1
+	}
+	
+	return true;
+}
+bool validName(string& name){
+	if(name.empty()){	//return false if name is empty
+		return false;
+	}
+	
+	for(char c : name){
+		if(isalpha(c)){	//return true if name contains any character
+			return true;
+		}
+	}
+	
+	return false;	//name contains integer or special characters
+}
+bool validRoll(int& stdRoll){
+	if(stdRoll == -1){	//check that roll is set to -1 or not
+		return false;	//return false if roll is set to -1
+	}
+	
+	return true;
+}
+bool validClass(int& stdClass){
+	if(stdClass == -1){	//check that roll is set to -1 or not
+		return false;	//return false if roll is set to -1
+	}
+	
+	return true;
+}
+void ignoreNL(){
+	cin.ignore(10000, '\n');
+}
+void clearInput(){
+	cin.clear();
+	cin.ignore(10000, '\n');
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
